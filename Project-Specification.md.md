@@ -14,7 +14,7 @@
 
 ## 2. Диаграмма структуры модулей (аналог диаграммы классов для C++)
 
-<img width="659" height="1088" alt="activity" src="https://github.com/user-attachments/assets/dc1038e3-b739-4d3e-a2d0-115ea1086592" />
+<img width="2315" height="446" alt="classes" src="https://github.com/user-attachments/assets/6fad75b7-bd89-40fc-97aa-7b695e323129" />
 
 **Описание.** Приложение модульное: заголовки в `includes/`, реализации в `src/`. Укажите, как связаны `common`, `db`, `auth`, `queries`, `mutations`, `payroll`, `storage`, `main`, и что все обращения к данным идут через SQLite C API.
 
