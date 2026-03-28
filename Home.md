@@ -14,5 +14,5 @@
 - [Репозиторий](Repository)
 
 ## Команда
-- [Гердий Егор] (https://github.com/VerogoR)
-- [Борисовец Андрей] (https://github.com/0-The-Fool-0)
+- [Гердий Егор](https://github.com/VerogoR)
+- [Борисовец Андрей](https://github.com/0-The-Fool-0)
