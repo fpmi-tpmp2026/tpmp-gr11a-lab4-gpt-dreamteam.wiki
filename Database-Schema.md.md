@@ -30,6 +30,6 @@
 | [extensions.sql](../sql/extensions.sql) | Таблицы начислений и изображений, триггер |
 | [seed.sql](../sql/seed.sql) | Тестовые данные и пользователи |
 
-## Визуальная схема (placeholder)
+## Визуальная схема
 
 ![photo_2026-03-28_10-25-32](https://github.com/user-attachments/assets/78d71200-33ca-4782-b408-9bc84244ff7d)
