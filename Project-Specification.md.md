@@ -55,8 +55,7 @@
 
 ## 7. Диаграмма компонентов
 
-<img width="1747" height="351" alt="components" src="https://github.com/user-attachments/assets/f650b203-67d5-4fd6-8a74-2c5b48aeb87b" />
-
+[![Схема компонентов](https://github.com/user-attachments/assets/f650b203-67d5-4fd6-8a74-2c5b48aeb87b)](https://github.com/user-attachments/assets/f650b203-67d5-4fd6-8a74-2c5b48aeb87b)
 
 **Описание.** Исполняемый модуль `helicopter_app`, зависимость от `libsqlite3`, файлы SQL в каталоге `sql/`, файл БД на диске, при наличии — отдельные тестовые бинарники и CI.
 
