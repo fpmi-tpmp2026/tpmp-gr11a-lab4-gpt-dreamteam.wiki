@@ -1,6 +1,14 @@
 # Навигация по вики
 
+## Общее
+
+[Главная](Home)
+
 [Глоссарий](Glossary.md) 
+
+[Репозиторий кода](Code-Repository.md) 
+
+## Командный проект
 
 [Функциональные требования](Functional-Requirements.md) 
 
@@ -12,14 +20,8 @@
 
 [Презентация проекта](Presentation.md)
 
-[Репозиторий кода](Code-Repository.md) 
-
 [Доска Kanban](https://github.com/orgs/fpmi-tpmp2026/projects/18)
 
-[Индивидуальный проект Гердий](Individual-Gerdiy.md)
-
-[Индивидуальный проект Борисовец](Individual-Борисовец.md)
-
-## Команда
-- [Гердий Егор](https://github.com/VerogoR)
-- [Борисовец Андрей](https://github.com/0-The-Fool-0)
+## Индивидуальные проекты
+- [Гердий Егор](Individual-Gerdiy.md)
+- [Борисовец Андрей](Individual-Борисовец.md)
