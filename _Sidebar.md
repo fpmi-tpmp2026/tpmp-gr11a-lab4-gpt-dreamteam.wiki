@@ -24,4 +24,9 @@
 
 ## Индивидуальные проекты
 - [Гердий Егор](Individual-Gerdiy.md)
+  - [Диаграмма вариантов использования](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-gpt-dreamteam/wiki/Abiturient-usecase.md)
+  - [Диаграммы деятельности](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-gpt-dreamteam/wiki/Abiturient-activity.md)
+  - [Диаграммы классов](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-gpt-dreamteam/wiki/Abiturient-class.md)
+  - [Диаграммы последовательностей](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-gpt-dreamteam/wiki/Abiturient-sequence.md)
+  - [Диаграмма компонентов](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-gpt-dreamteam/wiki/Abiturient-components.md)
 - [Борисовец Андрей](Individual-Борисовец.md)
