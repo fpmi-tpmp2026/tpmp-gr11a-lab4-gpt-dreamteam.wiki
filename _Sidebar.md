@@ -1,17 +1,15 @@
-## Навигация по вики
+# Навигация по вики
 
-| Раздел | Описание |
-|--------|----------|
-| [Глоссарий](Glossary.md) | Термины предметной области |
-| [Функциональные требования](Functional-Requirements.md) | Варианты использования и сценарии |
-| [Спецификация проекта](Project-Specification.md) | Диаграммы структуры и поведения (командный проект) |
-| [Дополнительная спецификация](Additional-Specification.md) | Нефункциональные требования |
-| [Схема базы данных](Database-Schema.md) | ER/описание таблиц и SQL |
-| [Презентация проекта](Presentation.md) | Ссылка на презентацию |
-| [Репозиторий кода](Code-Repository.md) | Ссылка на второй репозиторий с исходниками и GitHub Actions |
-| [Доска Kanban](https://github.com/orgs/fpmi-tpmp2026/projects/18) | Для организации работы команды использовалась Kanban-доска в системе Github projects |
-| [Индивидуальный проект Гердий](Individual-Gerdiy.md) | Ссылка на индивидуальный проект Гердия Егора |
-| [Индивидуальный проект Борисовец](Individual-Борисовец.md) | Ссылка на индивидуальный проект Борисовца Андрея |
+[Глоссарий](Glossary.md)
+[Функциональные требования](Functional-Requirements.md) 
+[Спецификация проекта](Project-Specification.md)
+[Дополнительная спецификация](Additional-Specification.md)
+[Схема базы данных](Database-Schema.md) 
+[Презентация проекта](Presentation.md)
+[Репозиторий кода](Code-Repository.md) 
+[Доска Kanban](https://github.com/orgs/fpmi-tpmp2026/projects/18)
+[Индивидуальный проект Гердий](Individual-Gerdiy.md)
+[Индивидуальный проект Борисовец](Individual-Борисовец.md)
 ## Команда
 - [Гердий Егор](https://github.com/VerogoR)
 - [Борисовец Андрей](https://github.com/0-The-Fool-0)
