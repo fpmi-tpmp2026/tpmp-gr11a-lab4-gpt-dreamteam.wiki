@@ -13,8 +13,10 @@
 | [Спецификация проекта](Project-Specification.md) | Диаграммы структуры и поведения (командный проект) |
 | [Дополнительная спецификация](Additional-Specification.md) | Нефункциональные требования |
 | [Схема базы данных](Database-Schema.md) | ER/описание таблиц и SQL |
-| [Презентация проекта](Presentation.md) | Ссылка на слайды (распределение задач, репозиторий, Kanban) |
+| [Презентация проекта](Presentation.md) | Ссылка на презентацию |
 | [Репозиторий кода](Code-Repository.md) | Ссылка на второй репозиторий с исходниками и GitHub Actions |
+| [Доска Kanban](https://github.com/orgs/fpmi-tpmp2026/projects/18) | Для организации работы команды использовалась Kanban-доска в системе Github projects |
+
 
 ## Команда
 - [Гердий Егор](https://github.com/VerogoR)
