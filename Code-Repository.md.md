@@ -5,3 +5,7 @@
 ## Ссылка
 
 https://github.com/VerogoR/tpmp-gr11-lab4-GPT-Dreamteam
+
+## Покрытие тестами
+
+https://app.codecov.io/github/VerogoR/tpmp-gr11-lab4-GPT-Dreamteam/tree/dev
